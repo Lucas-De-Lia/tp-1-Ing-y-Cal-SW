@@ -27,6 +27,7 @@ public class TodoController {
         //HOT FIX EXAMPLE
 
         // New feature 1
+        // New feature B to be deleted
 
         return service.getAllTodos()
                 .stream()
