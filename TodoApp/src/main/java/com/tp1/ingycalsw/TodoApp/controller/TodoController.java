@@ -24,6 +24,8 @@ public class TodoController {
 
     @GetMapping
     public List<TodoResponse> getAll() {
+        //HOT FIX EXAMPLE
+
         return service.getAllTodos()
                 .stream()
                 .map(mapper::toResponse)
